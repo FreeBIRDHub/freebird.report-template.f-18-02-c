@@ -1,0 +1,17 @@
+MAINTENANCE_AGENCY_ID,HEADER_ID,TABLE_ID,DIRECTION,CODE,LABEL,VALID_FROM,VALID_TO
+FREEBIRD,F_18.02.c_X0308,F_18.02.c,X,0308,Maximum amount of the collateral or guarantee that can be considered,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_X0309,F_18.02.c,X,0309,Collateral received and financial guarantees received,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_X0330,F_18.02.c,X,0330,Financial guarantees received on performing exposures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_X0340,F_18.02.c,X,0340,Financial guarantees received on non-performing exposures,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0009,F_18.02.c,Y,0009,Non-financial corporations,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0010,F_18.02.c,Y,0010,Commercial real estate (CRE) loans to small and medium-sized enterprises,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0020,F_18.02.c,Y,0020,Commercial real estate (CRE) loans to non-financial corporations other than SMEs,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0030,F_18.02.c,Y,0030,Loans collateralised by commercial immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0040,F_18.02.c,Y,0040,Of which: Loans with LTV ratio higher than 60% and less than or equal to 80%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0050,F_18.02.c,Y,0050,Of which: Loans with LTV ratio higher than 80% and less than or equal to 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0060,F_18.02.c,Y,0060,Of which: Loans with LTV ratio higher than 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0069,F_18.02.c,Y,0069,Households,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0070,F_18.02.c,Y,0070,Loans collateralised by residential immovable property,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0080,F_18.02.c,Y,0080,Of which: Loans with LTV ratio higher than 60% and less than or equal to 80%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0090,F_18.02.c,Y,0090,Of which: Loans with LTV ratio higher than 80% and less than or equal to 100%,2026-03-01,9999-12-31
+FREEBIRD,F_18.02.c_Y0100,F_18.02.c,Y,0100,Of which: Loans with LTV ratio higher than 100%,2026-03-01,9999-12-31
